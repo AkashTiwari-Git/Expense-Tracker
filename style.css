@@ -1,0 +1,64 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+#myForm{
+    padding: 60px;
+    border: 2px solid black;
+    margin: 20px auto;
+    width: 600px;
+    font-size: 1rem;
+    
+}
+
+
+dialog{
+    margin: 20px auto;
+    border: none;
+    border-radius: 12px;
+    padding: 25px;
+    width: 700px;
+}
+
+
+dialog::backdrop {
+    background: rgba(0, 0, 0, 0.4);
+}
+
+
+dialog input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+    box-sizing: border-box;
+}
+
+#openBtn{
+    padding: 5px 20px;
+    margin: 10px;
+
+}
+
+.list{
+    border: 2px solid black;
+    padding: 10px;
+    width: 80%;
+    margin: auto;
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row-reverse;
+}
+
+.container{
+    border: 2px solid black;
+    padding: 10px;
+    
+    margin: auto;
+    display: inline-flex;
+    width: 99%;
+    justify-content: space-between;
+}
+
